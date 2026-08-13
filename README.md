@@ -13,16 +13,10 @@
 
 <!-- Social Links -->
 <div data-importer="socials" align="center">
-  <a href="https://github.com/VikramNexus" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/github/default.svg" width="52" height="40" alt="github logo" />
-  </a>
-  <a href="https://linkedin.com" target="_blank">
+  <a href="https://www.linkedin.com/in/vikram-yadav-0b3999323?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
   </a>
-  <a href="https://twitter.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo" />
-  </a>
-  <a href="mailto:contact@example.com" target="_blank">
+  <a href="vy3052907@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
   </a>
 </div>
@@ -70,12 +64,3 @@
 </div>
 
 ###
-
-<!-- GitHub Stats -->
-<h3 align="left">📊 GitHub Statistics</h3>
-
-<div data-importer="stats" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VikramNexus&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="stats graph" /> 
-  <br /> 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikramNexus&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="top-langs graph" />
-</div>
