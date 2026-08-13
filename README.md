@@ -2,15 +2,16 @@
   <img data-importer="profile-views" src="https://komarev.com/ghpvc/?username=VikramNexus&color=007ec6&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
 
-<!-- Terminal Typing Animation Header -->
+<!-- Animated Terminal Header -->
 <div align="center">
   <a href="https://github.com/VikramNexus">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&height=70&lines=%3E_+Hi!+I'm+VikramNexus;%3E_+Full-Stack+Developer;%3E_+Open-Source+Contributor;%3E_+Welcome+to+my+GitHub!+%F0%9F%9A%80" alt="Terminal Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&height=70&lines=%3E_+Hi!+I'm+VikramNexus;%3E_+Software+Developer;%3E_+React+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+C%2B%2B;%3E_+Welcome+to+my+GitHub!+%F0%9F%9A%80" alt="Terminal Typing Animation" />
   </a>
 </div>
 
 <br />
 
+<!-- Social Links -->
 <div data-importer="socials" align="center">
   <a href="https://github.com/VikramNexus" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/github/default.svg" width="52" height="40" alt="github logo" />
@@ -28,38 +29,49 @@
 
 ###
 
+<!-- About Section -->
 <p data-importer="text" align="left">
   ⚡ <b>About Me:</b><br />
-  • 💻 <b>Developer:</b> Passionate about building modern, fast, and accessible web applications.<br />
-  • 🔭 <b>Current Focus:</b> React/Next.js, TypeScript, Node.js & Cloud Services.<br />
-  • 🌱 <b>Learning:</b> Distributed Systems & Advanced System Design.<br />
-  • 📫 <b>Connect:</b> Reach out on LinkedIn or drop an email!
+  • 💻 <b>Core Expertise:</b> Skilled in full-stack web development with <b>React.js</b> & <b>Node.js</b> alongside systems and application programming in <b>C</b>, <b>C++</b>, <b>Java</b>, and <b>Python</b>.<br />
+  • 🔭 <b>Current Focus:</b> Building high-performance web applications and solving complex algorithmic challenges.<br />
+  • 🌱 <b>Learning:</b> Backend architecture, optimization, and system design patterns.<br />
+  • 💬 <b>Ask me about:</b> Data Structures, Object-Oriented Programming, JavaScript/TypeScript, and Python scripting.<br />
+  • 📫 <b>Connect:</b> Feel free to reach out on LinkedIn or drop an email!
 </p>
 
 ###
 
-<h3 align="left">🚀 Tech Stack</h3>
+<!-- Tech Stack & Clickable Logos -->
+<h3 align="left">🛠️ Languages & Technologies</h3>
 
 <div data-importer="techs" align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/typescript/default.svg" height="40" alt="typescript logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/react/default.svg" height="40" alt="react logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/nextjs/default.svg" height="40" alt="nextjs logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/nodejs/default.svg" height="40" alt="nodejs logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/python/default.svg" height="40" alt="python logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/tailwindcss/default.svg" height="40" alt="tailwindcss logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/postgresql/default.svg" height="40" alt="postgresql logo" /> 
- <img width="12"/> 
- <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/tech/docker/default.svg" height="40" alt="docker logo" />
+  <a href="https://react.dev" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React logo" />
+  </a>
+  <img width="12"/>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="Node.js logo" />
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python logo" />
+  </a>
+  <img width="12"/>
+  <a href="https://www.java.com" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="Java logo" />
+  </a>
+  <img width="12"/>
+  <a href="https://isocpp.org" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="C++ logo" />
+  </a>
+  <img width="12"/>
+  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C logo" />
+  </a>
 </div>
 
 ###
 
+<!-- GitHub Stats -->
 <h3 align="left">📊 GitHub Statistics</h3>
 
 <div data-importer="stats" align="center">
