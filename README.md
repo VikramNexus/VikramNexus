@@ -2,8 +2,12 @@
   <img data-importer="profile-views" src="https://komarev.com/ghpvc/?username=VikramNexus&color=007ec6&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Vikram Nexus</h1>
-<h3 align="center">Full Stack Developer | Open Source Enthusiast | Building Modern Web Applications</h3>
+<!-- Terminal Typing Animation Header -->
+<div align="center">
+  <a href="https://github.com/VikramNexus">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&height=70&lines=%3E_+Hi!+I'm+VikramNexus;%3E_+Full-Stack+Developer;%3E_+Open-Source+Contributor;%3E_+Welcome+to+my+GitHub!+%F0%9F%9A%80" alt="Terminal Typing Animation" />
+  </a>
+</div>
 
 <br />
 
@@ -26,10 +30,10 @@
 
 <p data-importer="text" align="left">
   ⚡ <b>About Me:</b><br />
-  • 🔭 Currently building scalable web applications and open-source tools.<br />
-  • 🌱 Focused on mastering React/Next.js ecosystem, TypeScript, and Cloud Infrastructure.<br />
-  • 💬 Ask me about frontend architecture, UI/UX designs, or API development.<br />
-  • 📫 Connect with me on LinkedIn or drop an email!
+  • 💻 <b>Developer:</b> Passionate about building modern, fast, and accessible web applications.<br />
+  • 🔭 <b>Current Focus:</b> React/Next.js, TypeScript, Node.js & Cloud Services.<br />
+  • 🌱 <b>Learning:</b> Distributed Systems & Advanced System Design.<br />
+  • 📫 <b>Connect:</b> Reach out on LinkedIn or drop an email!
 </p>
 
 ###
@@ -56,7 +60,7 @@
 
 ###
 
-<h3 align="left">📊 GitHub Stats</h3>
+<h3 align="left">📊 GitHub Statistics</h3>
 
 <div data-importer="stats" align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VikramNexus&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="stats graph" /> 
