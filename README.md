@@ -16,7 +16,7 @@
 
 ## About
 
-I build websites, e-commerce stores, web apps and Android software for small businesses — clean design, fast loading, and payment-ready from day one. Business websites start at **$299**, and you pay after you approve the design.
+I build websites, e-commerce stores, web apps and Android software for small businesses — clean design, fast loading, and payment-ready from day one. Business websites start at **$99**, and you pay after you approve the design.
 
 - **Core stack:** React.js, Node.js, JavaScript/TypeScript
 - **Also:** Python, Java, C/C++, Kotlin (Android)
@@ -51,4 +51,4 @@ I build websites, e-commerce stores, web apps and Android software for small bus
 - **WhatsApp / Call:** +91 6201844773
 - **Instagram:** [@vikramnexus.studio](https://instagram.com/vikramnexus.studio)
 
-> Need a website for your business? DM **"WEBSITE"** on Instagram or email me — first design preview is free.
+> Need a website for your business? DM **"WEBSITE"** on Instagram, email me, or see my portfolio: https://vikramnexus.github.io — first design preview is free.
