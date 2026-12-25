@@ -1,66 +1,54 @@
-<div data-importer="profile-views" align="right">
-  <img data-importer="profile-views" src="https://komarev.com/ghpvc/?username=VikramNexus&color=007ec6&style=flat-square&label=Profile+Views" alt="Profile Views" />
-</div>
-
-<!-- Animated Terminal Header -->
 <div align="center">
-  <a href="https://github.com/VikramNexus">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vcenter=true&width=600&height=70&lines=%3E_+Hi!+I'm+VikramNexus;%3E_+Software+Developer;%3E_+React+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+C%2B%2B;%3E_+Welcome+to+my+GitHub!+%F0%9F%9A%80" alt="Terminal Typing Animation" />
-  </a>
+
+# Vikram Kumar
+### Founder, VikramNexus Studio
+
+**Websites • Apps • Software — built for US small businesses**
+
+[![Instagram](https://img.shields.io/badge/Instagram-%40vikramnexus.studio-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/vikramnexus.studio)
+[![Email](https://img.shields.io/badge/Email-vikramnexus.studio%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vikramnexus.studio@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B91%206201844773-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/916201844773)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikram%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikram-yadav-0b3999323)
+
 </div>
 
-<br />
+---
 
-<!-- Social Links -->
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/vikram-yadav-0b3999323?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="vy3052907@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
-  </a>
-</div>
+## About
 
-###
+I build websites, e-commerce stores, web apps and Android software for small businesses — clean design, fast loading, and payment-ready from day one. Business websites start at **$299**, and you pay after you approve the design.
 
-<!-- About Section -->
-<p data-importer="text" align="left">
-  ⚡ <b>About Me:</b><br />
-  • 💻 <b>Core Expertise:</b> Skilled in full-stack web development with <b>React.js</b> & <b>Node.js</b> alongside systems and application programming in <b>C</b>, <b>C++</b>, <b>Java</b>, and <b>Python</b>.<br />
-  • 🔭 <b>Current Focus:</b> Building high-performance web applications and solving complex algorithmic challenges.<br />
-  • 🌱 <b>Learning:</b> Backend architecture, optimization, and system design patterns.<br />
-  • 💬 <b>Ask me about:</b> Data Structures, Object-Oriented Programming, JavaScript/TypeScript, and Python scripting.<br />
-  • 📫 <b>Connect:</b> Feel free to reach out on LinkedIn or drop an email!
-</p>
+- **Core stack:** React.js, Node.js, JavaScript/TypeScript
+- **Also:** Python, Java, C/C++, Kotlin (Android)
+- **Current focus:** High-performance web apps, e-commerce with payments, Android utilities
+- **Learning:** Backend architecture, optimization, system design
 
-###
+## Featured Work
 
-<!-- Tech Stack & Clickable Logos -->
-<h3 align="left">🛠️ Languages & Technologies</h3>
+| Project | What it is | Stack |
+|---|---|---|
+| [GreebClothingwebsite](https://github.com/VikramNexus/GreebClothingwebsite) | Responsive e-commerce store with database and online payments | JavaScript, Firebase, Razorpay |
+| NexKey AI | Android keyboard with inline AI translation, glide typing, Hinglish/Hindi support | Kotlin, Jetpack Compose |
+| [SchoolManagementWebApp](https://github.com/VikramNexus/SchoolManagementWebApp) | School management web application | JavaScript |
+| [College-wifi-Assistant](https://github.com/VikramNexus/College-wifi-Assistant) | College Wi-Fi assistant utility | Java |
 
-<div data-importer="techs" align="left">
-  <a href="https://react.dev" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React logo" />
-  </a>
-  <img width="12"/>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="45" alt="Node.js logo" />
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python logo" />
-  </a>
-  <img width="12"/>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="Java logo" />
-  </a>
-  <img width="12"/>
-  <a href="https://isocpp.org" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" alt="C++ logo" />
-  </a>
-  <img width="12"/>
-  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" alt="C logo" />
-  </a>
-</div>
+## Tech Stack
 
-###
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+## Work With Me
+
+- **Company email:** vikramnexus.studio@gmail.com
+- **Personal email:** vy3052907@gmail.com
+- **WhatsApp / Call:** +91 6201844773
+- **Instagram:** [@vikramnexus.studio](https://instagram.com/vikramnexus.studio)
+
+> Need a website for your business? DM **"WEBSITE"** on Instagram or email me — first design preview is free.
